@@ -1,1 +1,1 @@
-<div align="center" >:copyright: 2018 - 2021 <a href="https://lruihao.cn" target="_blank">Lruihao</a></div>
+<div align="center" >© 2018 - 2022 <a href="https://lruihao.cn" target="_blank">Lruihao</a></div>
