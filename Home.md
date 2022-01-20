@@ -1,8 +1,10 @@
 ## Branchs
 
-- main
-- dev  _Develope some custom feature_
-- docs _Improvements or additions to documentation_
+|branchs|discription|
+| :-- | :-- |
+| main | |
+| dev | _Develope some custom feature_ |
+| docs | _Improvements or additions to documentation_ |
 
 ## Merge
 
