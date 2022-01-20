@@ -1,12 +1,14 @@
-## Branchs
+## Branches
 
 |Branch|Discription|
 | :-- | :-- |
-| main | GitHub Actions on push |
-| docs | _Improvements or additions to documentation and developments of few custom features_ |
+| main | _GitHub Actions on push_ |
+| docs | _Improvements or additions to documentation_ |
 
 ## Deploy
-main => docs: `--rebase`
+- **main => docs:** `--merge` (_To keep two functionally independent branches_)
+- **main => origin/main:** `--rebase` (_developments of few custom features_)
+
 
 ## Commit message
 
