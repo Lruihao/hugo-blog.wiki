@@ -1,16 +1,11 @@
 ## Branchs
 
-|branchs|discription|
+|Branchs|Discription|
 | :-- | :-- |
-| main | |
-| dev | _Develope some custom feature_ |
-| docs | _Improvements or additions to documentation_ |
+| main | GitHub Actions on push |
+| docs | _Improvements or additions to documentation and developments of few custom features_ |
 
-## Merge
-
-- [x] dev => main
-- [x] docs => main
-- [x] dev => docs
-- [ ] docs => dev
+## Deploy
+main => docs: `--rebase`
 
 ## [Commit message](https://github.com/Lruihao/hugo-blog/wiki/Commit-message)
