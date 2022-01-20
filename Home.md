@@ -6,8 +6,8 @@
 | docs | _Improvements or additions to documentation_ |
 
 ## Deploy
-- **main => docs:** `--merge` (_To keep two functionally independent branches_)
-- **main => origin/main:** `--rebase` (_developments of few custom features_)
+- **main => docs:** `--merge`  <br>_To keep two functionally independent branches_
+- **main => origin/main:** `--rebase`  <br>_developments of few custom features_
 
 
 ## Commit message
