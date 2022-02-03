@@ -1,6 +1,6 @@
 ## Branches
 
-|Branch|Discription|
+|Branch|Description|
 | :-- | :-- |
 | main | _GitHub Actions on push_ |
 | docs | _Improvements or additions to documentation_ |
