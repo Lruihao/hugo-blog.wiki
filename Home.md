@@ -2,13 +2,15 @@
 
 |Branch|Description|
 | :-- | :-- |
-| main | _GitHub Actions on push_ |
+| main | _Developments of few custom features (GitHub Actions on push)_ |
 | docs | _Improvements or additions to documentation_ |
 
 ## Deploy
-- **docs <=> main:** `--merge`  <br>_To keep two functionally independent branches_
-- **origin/main => main:** `--rebase`  <br>_developments of few custom features_
 
+> To keep two functionally independent branches.
+
+- **docs => main:** `--merge` merge branch docs to main
+- **main => docs:** `--rebase` rebase branch docs to main
 
 ## Commit message
 
