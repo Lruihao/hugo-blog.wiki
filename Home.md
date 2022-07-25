@@ -3,7 +3,7 @@
 |Branch|Description|
 | :-- | :-- |
 | main | _GitHub Actions on push_ |
-| docs | _Improvements or additions to documentation_ |
+| ~~docs~~ (deprecated) | _~~Improvements or additions to documentation~~_ <br> (_replaced by blog-content submodule_) |
 
 ## Deploy
 - **docs <=> main:** `--merge`  <br>_To keep two functionally independent branches_
